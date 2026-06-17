@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Large binary files – never commit
+*.gguf
+*.pdf
+*.bin
+
+# Generated vector index (rebuild with: python main.py)
+data/faiss.index
+data/chunks.pkl
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Task requirements document (internal only)
+REQUIREMENTS.md

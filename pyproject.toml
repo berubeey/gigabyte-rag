@@ -1,0 +1,22 @@
+[project]
+name = "gigabyte-rag"
+version = "0.1.0"
+description = "RAG system for GIGABYTE AORUS MASTER 16 AM6H specs Q&A"
+requires-python = ">=3.11"
+
+dependencies = [
+    "llama-cpp-python>=0.2.0",
+    "sentence-transformers>=2.7.0",
+    "faiss-cpu>=1.8.0",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "python-dotenv>=1.0.0",
+    "numpy>=1.26.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

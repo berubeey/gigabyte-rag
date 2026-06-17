@@ -1,0 +1,34 @@
+{
+  "model": "AORUS MASTER 16 AM6H",
+  "variants": ["BZH", "BYH", "BXH"],
+  "specs": {
+    "os": "Windows 11 Pro / Windows 11 Home / UEFI Shell OS",
+    "cpu": "Intel® Core™ Ultra 9 Processor 275HX, 36MB cache, up to 5.4 GHz, 24 cores, 24 threads",
+    "display": "16\" 16:10 OLED WQXGA (2560×1600) 240Hz, 1ms, DCI-P3 100%, 500nits (peak), 1,000,000:1 contrast ratio, NVIDIA® G-SYNC®, NVIDIA® Advanced Optimus, VESA DisplayHDR True Black 500, VESA ClearMR 10000, Pantone® Validated, TÜV Rheinland Low Blue Light, Dolby Vision®",
+    "memory": "Up to 64GB DDR5 5600MHz, 2x SO-DIMM sockets for expansion",
+    "storage": "1x PCIe Gen5 M.2 slot, 1x PCIe Gen4x4 M.2 slot, Up to 4TB PCIe NVMe™ M.2 SSD",
+    "keyboard": "3-zone RGB Backlit Keyboard, Up to 1.7mm Key-travel, Support N-Key",
+    "ports_left": "1x DC in, 1x RJ-45, 1x HDMI 2.1, 1x Type-A USB3.2 Gen2, 1x Type-C with Thunderbolt™5 (USB4, DisplayPort™ 2.1, Power Delivery 3.0)",
+    "ports_right": "1x Type-A USB3.2 Gen2, 1x Type-C with Thunderbolt™4 (USB4, DisplayPort™ 1.4, Power Delivery 3.0), 1x MicroSD (UHS-II), 1x Audio Jack (mic/headphone combo)",
+    "audio": "4x 2W speakers, Microphone, Dolby Atmos®, Smart Amp Technology",
+    "wireless": "WIFI 7 (802.11be 2x2), LAN: 1G, Bluetooth v5.4",
+    "webcam": "FHD (1080p) IR Webcam, Built-in array Microphone, Windows Hello Face Authentication",
+    "security": "Firmware-based TPM, Intel® Platform Trust Technology (Intel® PTT)",
+    "battery": "Li Polymer 99Wh",
+    "adapter": "330W AC Adapter",
+    "dimensions": "357 x 254 x 23~29.9 mm",
+    "weight": "~2.5 kg",
+    "color": "Dark Tide"
+  },
+  "variant_specs": {
+    "BZH": {
+      "gpu": "NVIDIA® GeForce RTX™ 5090 Laptop GPU, 24GB GDDR7, 175W Maximum Graphics Power with Dynamic Boost, AI Boost: 1797 MHz (1597 MHz Boost Clock + 200 MHz OC)"
+    },
+    "BYH": {
+      "gpu": "NVIDIA® GeForce RTX™ 5080 Laptop GPU, 16GB GDDR7, 175W Maximum Graphics Power with Dynamic Boost, AI Boost: 1902 MHz (1702 MHz Boost Clock + 200 MHz OC)"
+    },
+    "BXH": {
+      "gpu": "NVIDIA® GeForce RTX™ 5070 Ti Laptop GPU, 12GB GDDR7, 140W Maximum Graphics Power with Dynamic Boost, AI Boost: 1962 MHz (1762 MHz Boost Clock + 200 MHz OC)"
+    }
+  }
+}
